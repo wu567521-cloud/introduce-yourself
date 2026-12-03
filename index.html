@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wu | 作品集</title>
+
+    <!-- 連結 CSS 樣式表 -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- 左側側邊欄 -->
+    
+<!-- 左側可收合側邊欄 -->
+<aside class="sidebar">
+
+    <!-- 側邊欄標題與收合按鈕 -->
+    <div class="sidebar-header">
+
+        <div class="brand">
+            <h2>WU</h2>
+             <p style="text-align: right; ">的作品集</p>
+        </div>
+
+        <button
+            id="sidebarToggle"
+            class="sidebar-toggle"
+            type="button"
+            aria-label="收合側邊欄"
+            aria-expanded="true"
+            title="收合側邊欄">
+            ☰
+        </button>
+
+    </div>
+
+
+    <!-- 導覽選單 -->
+    <nav class="sidebar-nav">
+
+
+        <div class="nav-group">
+
+            <p class="nav-group-title">主要選單</p>
+
+            <button class="nav-button active"
+                    data-page="home"
+                    data-title="首頁"
+                    title="就是首頁在期待啥嘞">
+                <i class="fa-solid fa-house"></i>
+                <span class="nav-label">首頁</span>
+            </button>
+
+            <button class="nav-button"
+                    data-page="about"
+                    data-title="個人介紹"
+                    title="介紹天下第一帥">
+                <i class="fa-solid fa-circle-user"></i>
+                <span class="nav-label">個人介紹</span>
+            </button>
+
+            <button class="nav-button"
+                    data-page="projects"
+                    data-title="GitHub 專案"
+                    title="很棒的">
+                <span class="nav-icon">⌘</span>
+                <span class="nav-label">GitHub 專案</span>
+            </button>
+
+            <button class="nav-button"
+                    data-page="achievements"
+                    data-title="競賽成績"
+                    title="可惜">
+                <i class="fa-solid fa-trophy"></i>
+                <span class="nav-label">競賽成績</span>
+            </button>
+
+            <button class="nav-button"
+                    data-page="learning"
+                    data-title="學習歷程"
+                    title="簡稱學歷">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span class="nav-label">學習歷程</span>
+            </button>
+
+            <button class="nav-button"
+                    data-page="contact"
+                    data-title="開發中"
+                    title="要假啥咧">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+                <span class="nav-label">開發中</span>
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- 側邊欄底部 -->
+    <div class="sidebar-footer">
+        <p>君子吳</p>
+        <span>我的藝名--我期許自己是翩翩君子</span>
+    </div>
+
+</aside>
+
+
+
+    <!-- 右側主要內容區域 -->
+    <main class="main-content">
+
+        <header class="top-header">
+            <p>個人作品集 / <span id="pageTitle">首頁</span></p>
+        </header>
+
+
+        <!-- 首頁 -->
+        <section id="home" class="page">
+
+            <div class="welcome-section">
+                <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+                <h3>萬事皆安，吾乃吳群豪。</h3>
+
+                <h2>資工系學生</h2>
+
+                <p>
+                    歡迎來到我的個人技術作品集。
+                    這裡記錄我的程式開發經歷、
+                    專案成果與技術學習歷程。
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- 個人介紹 -->
+        <section id="about" class="page" hidden>
+
+            <div class="content-header">
+                <h1>個人介紹</h1>
+                <p>About Me</p>
+            </div>
+
+            <div class="content-card">
+                <h2>關於我</h2>
+
+                <p>
+                  沒啥可說的
+                </p>
+                
+            </div>
+
+        </section>
+
+
+        <!-- GitHub 專案 -->
+        <section id="projects" class="page" hidden>
+
+            <div class="content-header">
+                <h1>GitHub 專案</h1>
+                <p>My Development Projects</p>
+            </div>
+
+            <div >
+
+                <article class="content-card project-card">
+                    <span class="project-type">PERSONAL PROJECT</span>
+
+                    <h2>
+                      <a href="https://github.com/wu567521-cloud/Tetris"
+                       target="_blank" rel="noopener noreferrer">
+                    Tetris
+                    </a>
+                      </h2>
+
+                    <p>
+                        使用 Python 開發的俄羅斯方塊遊戲
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Game </span>
+                    </div>
+
+                    
+                </article>
+                    </div>
+                    <div>
+                <article class="content-card project-card">
+                    <span class="project-type">TEAM PROJECT</span>
+
+                    <h2>
+                      <a href="https://github.com/watermelen63/LocalGenPhoto"
+                       target="_blank" rel="noopener noreferrer">LocalGenPhoto
+                       </a></h2>
+
+                    <p>
+                        參與本地端生圖AI專案前端介面開發，
+                        由他watermelen63協助上傳。
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>API</span>
+                    </div>
+
+                    
+                </article>
+
+            </div>
+
+            <div class="content-card github-profile">
+                <h2>GitHub Profile</h2>
+                <p>查看我的其他程式碼與開發紀錄。</p>
+
+                <a href="https://github.com/wu567521-cloud"
+                   target="_blank" rel="noopener noreferrer">
+                    前往 GitHub 個人頁面 →
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- 競賽成績 -->
+        <section id="achievements" class="page" hidden>
+
+            <div class="content-header">
+                <h1>競賽成績</h1>
+                <p>Programming Achievements</p>
+            </div>
+
+            <div class="achievement-grid">
+
+                <div class="content-card achievement-card">
+                    <p class="achievement-label">APCS(觀念題)</p>
+
+                    <h2>4</h2>
+
+                    <p>級分</p>
+                </div>
+
+                <div class="content-card achievement-card">
+                    <p class="achievement-label">APCS(實作題)</p>
+
+                    <h2>2</h2>
+
+                    <p>級分</p>
+                </div>
+
+            </div>
+            <div class="content-card achievement-card">
+                    <p class="achievement-label">CPE</p>
+
+                    <h2>2</h2>
+
+                    <p>解題數</p>
+                </div>
+            <div class="content-card">
+                <h2>競賽與學習紀錄</h2>
+
+                <p>
+                    持續透過程式競賽與演算法練習，
+                    強化問題分析、邏輯思考與程式實作能力。
+                </p>
+
+                <p>
+                    未來將持續累積 CPE 解題紀錄，
+                    並精進資料結構與演算法。
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- 技術能力 -->
+        <section id="skills" class="page" hidden>
+
+            <div class="content-header">
+                <h1>技術能力</h1>
+                <p>Technical Skills</p>
+            </div>
+
+            <div class="content-card">
+                <h2>程式語言</h2>
+
+                <div class="skill-list">
+                    <span>Python</span>
+                    <span>C++</span>
+                    <span>JavaScript</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>開發工具</h2>
+
+                <div class="skill-list">
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>VS Code</span>
+                    <span>Docker</span>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>學習方向</h2>
+
+                <div class="skill-list">
+                    <span>人工智慧</span>
+                    <span>大型語言模型</span>
+                    <span>資料結構與演算法</span>
+                    <span>軟體開發</span>
+                </div>
+            </div>
+
+        </section>
+      
+<!-- 學習歷程 -->
+<section id="learning" class="page" hidden>
+
+    <div class="content-header">
+        <h1>學習歷程</h1>
+        <p>Learning Journey</p>
+    </div>
+
+    <div class="content-card">
+        <h2>建功國小</h2>
+        <p>快樂</p>
+    </div>
+
+    <div class="content-card">
+        <h2>新光國中</h2>
+        <p>有點快樂</p>
+    </div>
+
+    <div class="content-card">
+        <h2>東山高中</h2>
+        <p>不快樂</p>
+    </div>
+
+    <div class="content-card">
+        <h2>亞洲大學</h2>
+        <p>快樂</p>
+    </div>
+
+</section>
+
+
+<!-- 開發中 -->
+<section id="contact" class="page" hidden>
+
+    <div class="content-header">
+        <h1>空空如野~~~</h1>
+        
+    </div>
+
+    
+
+</section>
+
+    </main>
+
+</div>
+
+    <!-- 連結 JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
